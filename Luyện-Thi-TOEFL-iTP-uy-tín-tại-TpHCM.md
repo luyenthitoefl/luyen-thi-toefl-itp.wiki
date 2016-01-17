@@ -4,7 +4,7 @@
 
 **TOEFL iTP** cũng là một hình thức thi của TOEFL (Test of English as a Foreign Language) cũng như một số chứng chỉ khác như: TOEIC, IELTS, TOEFL iBT,... dùng để đánh giá năng lực của học viên. Tuy nhiên, mỗi loại chứng chỉ đánh giá ở một khía cạnh khác nhau tùy theo vị trí và nhu cầu cụ thể. Người ta dùng TOEFL iTP cho việc xét đầu ra Cao học, xin học bổng du học hay yêu cầu của tổ chức giáo dục, cơ quan,...
 
-Hiện nay, có rất nhiều trung tâm [luyện thi TOEFL iTP](http://newsky.edu.vn/luyen-thi-toefl-itp/) uy tín, lâu năm tại tphcm. Học viên có thể tìm học những trung tâm phù hợp với nhu cầu của mình và phong cách học của mình,... Bởi vì, mỗi trung tâm đều có 1 nét riêng biệt tạo nên sự khác biệt của trung tâm đó. Do đó, việc đầu tiên là học viên tìm được môi trường phù hợp là rất quan trọng, vì nếu tìm không đúng môi trường học viên rất dễ nhàm chán và mất thời gian cho việc luyện thi mà thu về không được bao nhiêu.
+Hiện nay, có rất nhiều trung tâm **[luyện thi TOEFL iTP](http://newsky.edu.vn/luyen-thi-toefl-itp/)** uy tín, lâu năm tại tphcm. Học viên có thể tìm học những trung tâm phù hợp với nhu cầu của mình và phong cách học của mình,... Bởi vì, mỗi trung tâm đều có 1 nét riêng biệt tạo nên sự khác biệt của trung tâm đó. Do đó, việc đầu tiên là học viên tìm được môi trường phù hợp là rất quan trọng, vì nếu tìm không đúng môi trường học viên rất dễ nhàm chán và mất thời gian cho việc luyện thi mà thu về không được bao nhiêu.
 
 **Tại trung tâm tiếng Anh NEWSKY**, luyện thi TOEFL iTP là khóa học đặc biệt cho học viên cao học hay anh/chị đang đi làm giúp học viên tập trung tối đa luyện đề thi TOEFL iTP từ cơ bản đến nâng cao một cách nhuần nhuyễn trong thời gian làm bài tối ưu nhất.
 
